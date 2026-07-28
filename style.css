@@ -311,7 +311,7 @@ h1 {
 
 .location-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 18px;
 }
 
@@ -481,12 +481,10 @@ h1 {
   }
 
   .split-layout,
-  .location-grid,
   .pricing-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .contact-card,
   .split-layout > * {
     grid-column: 1 / -1;
   }
